@@ -1,6 +1,13 @@
 # Changelog
 
-## Unreleased
+## v0.3.3 -- 2026-12-02
+
+v0.3.2 was bumped in `package.json` on 2026-11-05 (#92) and never tagged; this release supersedes it, so there is no `v0.3.2` tag.
+
+- **fix(site): `.reveal` is guarded on a working IntersectionObserver (#81).** Content no longer stays hidden where the observer is missing.
+- **fix(site): the retired `demo.vivijure.com` links are dropped (#88).**
+- **fix(deps): `sharp` pinned to 0.35.4 for GHSA-rgj7-g3m4-5g8c (#78), and the `undici`, `sharp` and `ws` overrides move to patched versions (#110).**
+- **fix(ci): the coverage job runs the real test suite (fc#2279, #99).**
 
 - **docs(site): GGC is Pagefeather b-dosql, not a Container (#103).**
   - The GGC card no longer says Cloudflare Container. ggc.sh is the live WooCommerce example on Pagefeather.
