@@ -1,6 +1,8 @@
 # skyphusion-org
 
-The intro site for **skyphusion.org** -- who we are and what we make. Apex and `www` both
+The intro site for **skyphusion.org** -- who we are and what we make. The flagship on the page is
+**Pagefeather** (WordPress and WooCommerce on Cloudflare Workers, in your own Cloudflare account;
+https://pagefeather.dev). Vivijure, Postern, Prism and the rest follow it. Apex and `www` both
 route here (`wrangler.toml` custom domains). The AI playground lives at
 **https://play.skyphusion.org** (prism), not at the org root.
 
@@ -25,7 +27,7 @@ Routes for `skyphusion.org` and `www.skyphusion.org` are already in `wrangler.to
 
 ## Scope
 This is the **front door**, not an app. The playground (play.skyphusion.org), the studio
-(Vivijure), the worlds, and the blog (skyphusion.net) live elsewhere. Keep this lean.
+(Vivijure), Pagefeather's docs (pagefeather.dev), the worlds, and the blog (skyphusion.net) live elsewhere. Keep this lean.
 
 ## Who this is for
 
@@ -36,6 +38,7 @@ Visitors evaluating Skyphusion Labs and anyone looking for the front door to our
 - **Live site:** https://skyphusion.org
 - **Blog:** https://skyphusion.net
 - **Open source:** https://github.com/skyphusion-labs
+- **Pagefeather (flagship):** https://pagefeather.dev
 - **Vivijure:** https://vivijure.dev
 
 ## License

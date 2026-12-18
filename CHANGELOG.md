@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **feat(site): Pagefeather is the flagship (fl1218, #120).** The hero, the first card, the title, the meta description, Open Graph, Twitter, JSON-LD, `llms.txt` and the sitemap lead with Pagefeather. Vivijure stays below it. The copy states v0.5.0, pre-alpha, no hosted service, and links the known limitations.
+
 ## v0.3.3 -- 2026-12-02
 
 v0.3.2 was bumped in `package.json` on 2026-11-05 (#92) and never tagged; this release supersedes it, so there is no `v0.3.2` tag.

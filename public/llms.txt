@@ -1,9 +1,17 @@
 # skyphusion.org
 
-> Skyphusion Labs: free AGPL open source tools you own. Not for sale.
-> Product focus: Vivijure + Postern. Also Prism, Hollow Grid, tooling.
+> Skyphusion Labs: free open source tools you own. Not for sale.
+> Flagship: Pagefeather (WordPress and WooCommerce on Cloudflare Workers, in your own Cloudflare account). Also Vivijure, Postern, Prism, Hollow Grid, tooling.
 
-## Flagship
+## Flagship: Pagefeather
+- Pagefeather (WordPress on Cloudflare; WooCommerce on Cloudflare Workers; WordPress in your own Cloudflare account): https://pagefeather.dev
+- Pagefeather source (GPL-2.0-or-later): https://github.com/skyphusion-labs/pagefeather
+- Latest release v0.5.0, pre-alpha. There is no hosted Pagefeather service.
+- Known limitations: https://github.com/skyphusion-labs/pagefeather/blob/main/docs/guide/limits.md
+- Platforms: Cloudflare Workers is supported. Bunny.net and Azion are previews. Wasmer Edge, Gcore FastEdge and local Deno are research.
+- GGC store (a Pagefeather example): https://ggc.sh
+
+## Film studio
 - Vivijure (self-hosted AI film studio, Studio 1.0 open train): https://vivijure.dev
 - Vivijure constellation: https://github.com/skyphusion-labs/vivijure
 - Postern (email for humans and agents): https://posternonline.com
@@ -26,11 +34,9 @@
 - SidVicious_exe: https://github.com/skyphusion-labs/SidVicious_exe
 - Slate (Discord screenwriter for Vivijure): https://github.com/skyphusion-labs/slate
 
-## WordPress
+## WordPress plugins
 - Skyphusion AI (WordPress plugin, live on WordPress.org): https://wordpress.org/plugins/skyphusion-ai/
-- Pagefeather (b-dosql default; container store path retired): https://github.com/skyphusion-labs/pagefeather
 - Zaraz Consent: https://github.com/skyphusion-labs/zaraz-consent
-- GGC store (Pagefeather example, no store Container): https://ggc.sh
 
 ## In development
 - A forex trading bot on MetaTrader 4 (no public link yet)
