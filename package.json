@@ -1,7 +1,7 @@
 {
   "name": "skyphusion-org",
   "version": "0.3.3",
-  "description": "skyphusion.org intro site: Skyphusion Labs (Vivijure, Postern, Prism, Hollow Grid, crew-bus, tooling).",
+  "description": "skyphusion.org intro site: Skyphusion Labs (flagship Pagefeather: WordPress and WooCommerce on Cloudflare Workers; also Vivijure, Postern, Prism, Hollow Grid, tooling).",
   "license": "MIT",
   "homepage": "https://skyphusion.org",
   "repository": {
@@ -11,6 +11,8 @@
   "keywords": [
     "cloudflare-workers",
     "static-site",
+    "pagefeather",
+    "wordpress-on-cloudflare",
     "open-source",
     "skyphusion-labs",
     "landing-page"

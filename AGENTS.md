@@ -4,7 +4,7 @@ This file is the guide for any coding agent and any contributor. Follow it.
 
 ## What this project is
 
-skyphusion.org is the intro site for Skyphusion Labs. It says who we are and what we make. A thin Cloudflare Worker serves static files from `public/`. There is no framework. There is no build step. Read [README.md](README.md).
+skyphusion.org is the intro site for Skyphusion Labs. It says who we are and what we make. The flagship is Pagefeather (WordPress and WooCommerce on Cloudflare Workers). It comes first in the hero, the first card, the metadata, the JSON-LD and `public/llms.txt`. Vivijure stays below it. State Pagefeather's limit next to every claim: pre-alpha, no hosted service. A thin Cloudflare Worker serves static files from `public/`. There is no framework. There is no build step. Read [README.md](README.md).
 
 The version is in `package.json`. See the latest `v*` tag. Live hosts are skyphusion.org and www.skyphusion.org.
 

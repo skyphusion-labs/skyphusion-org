@@ -3,10 +3,11 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Skyphusion Labs: free AGPL open source by Conrad Rockenhaus</title>
-  <meta name="description" content="Skyphusion Labs builds free, open source software that is not for sale: Postern, Vivijure, Prism, Skyphusion AI for WordPress, The Hollow Grid, and more." />
+  <title>Pagefeather: WordPress and WooCommerce on Cloudflare Workers | Skyphusion Labs</title>
+  <meta name="description" content="Pagefeather runs WordPress and WooCommerce on Cloudflare Workers, in your own Cloudflare account. Pre-alpha, GPL-2.0-or-later, no hosted service. Made by Skyphusion Labs." />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="author" content="Conrad Rockenhaus" />
+  <meta name="keywords" content="WordPress on Cloudflare, WooCommerce on Cloudflare Workers, WordPress in your own Cloudflare account, Pagefeather, Skyphusion Labs" />
   <meta name="theme-color" content="#0a0f1e" />
   <link rel="canonical" href="https://skyphusion.org/" />
   <link rel="icon" href="/logo-icon.svg" type="image/svg+xml" />
@@ -18,11 +19,12 @@
   <link rel="me" href="https://github.skyphusion.net" />
   <link rel="me" href="https://x.com/rockrockenhaus" />
   <link rel="me" href="https://www.linkedin.com/in/skyphusion/" />
+  <link rel="me" href="https://pagefeather.dev" />
   <link rel="me" href="https://vivijure.dev" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Skyphusion Labs" />
-  <meta property="og:title" content="Skyphusion Labs: free AGPL open source by Conrad Rockenhaus" />
-  <meta property="og:description" content="Free use forever, developed in the open: Postern, the Vivijure AI film studio, Prism, Skyphusion AI for WordPress, and more. No lock-in." />
+  <meta property="og:title" content="Pagefeather: WordPress and WooCommerce on Cloudflare Workers | Skyphusion Labs" />
+  <meta property="og:description" content="Pagefeather, the Skyphusion Labs flagship: WordPress and WooCommerce on Cloudflare Workers, in your own account. Pre-alpha (v0.5.0), GPL-2.0-or-later, no hosted service." />
   <meta property="og:url" content="https://skyphusion.org/" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:image" content="https://skyphusion.org/og-image.png" />
@@ -33,8 +35,8 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@rockrockenhaus" />
   <meta name="twitter:creator" content="@rockrockenhaus" />
-  <meta name="twitter:title" content="Skyphusion Labs: free AGPL open source by Conrad Rockenhaus" />
-  <meta name="twitter:description" content="Free use forever, developed in the open: Postern, the Vivijure AI film studio, Prism, Skyphusion AI for WordPress, and more. No lock-in." />
+  <meta name="twitter:title" content="Pagefeather: WordPress and WooCommerce on Cloudflare Workers | Skyphusion Labs" />
+  <meta name="twitter:description" content="Pagefeather, the Skyphusion Labs flagship: WordPress and WooCommerce on Cloudflare Workers, in your own account. Pre-alpha (v0.5.0), GPL-2.0-or-later, no hosted service." />
   <meta name="twitter:image" content="https://skyphusion.org/og-image.png" />
   <meta name="twitter:image:alt" content="Skyphusion Labs | We build things you can keep." />
   <script type="application/ld+json">
@@ -46,7 +48,7 @@
         "@id": "https://skyphusion.org/#website",
         "url": "https://skyphusion.org/",
         "name": "Skyphusion Labs",
-        "description": "Free, open source software that is not for sale. Vivijure AI film studio, Postern mailbox, Prism playground, The Hollow Grid, and more.",
+        "description": "Free, open source software that is not for sale. Pagefeather (WordPress and WooCommerce on Cloudflare Workers) is the main product. Also Vivijure, Postern, Prism, The Hollow Grid, and more.",
         "inLanguage": "en-US",
         "publisher": { "@id": "https://skyphusion.org/#organization" }
       },
@@ -60,7 +62,8 @@
           "@type": "ImageObject",
           "url": "https://skyphusion.org/logo-icon.svg"
         },
-        "description": "Skyphusion Labs builds free, AGPL-3.0 open source software for people who want to own what they run: AI film production, email for humans and agents, multimodal AI playgrounds, persistent text worlds, and edge-native infrastructure.",
+        "description": "Skyphusion Labs builds free open source software for people who want to own what they run. Its main product is Pagefeather, which runs WordPress and WooCommerce on Cloudflare Workers in your own Cloudflare account. It also makes AI film production, email for humans and agents, multimodal AI playgrounds, and persistent text worlds.",
+        "owns": { "@id": "https://skyphusion.org/#pagefeather" },
         "founder": { "@id": "https://skyphusion.org/#founder" },
         "sameAs": [
           "https://github.com/skyphusion-labs",
@@ -70,6 +73,8 @@
           "https://github.com/skyphusion",
           "https://x.com/rockrockenhaus",
           "https://www.linkedin.com/in/skyphusion/",
+          "https://pagefeather.dev",
+          "https://github.com/skyphusion-labs/pagefeather",
           "https://vivijure.dev",
           "https://demo.posternonline.com",
           "https://play.skyphusion.org"
@@ -92,6 +97,30 @@
           "https://x.com/rockrockenhaus",
           "https://www.linkedin.com/in/skyphusion/"
         ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://skyphusion.org/#pagefeather",
+        "name": "Pagefeather",
+        "alternateName": "Pagefeather: WordPress and WooCommerce on Cloudflare Workers",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Cloudflare Workers",
+        "description": "A multi-edge framework for WordPress and WooCommerce, in your own accounts. PHP runs as WebAssembly with a thin host layer per edge. Supported on Cloudflare Workers; other edges are preview or research. Pre-alpha. There is no hosted Pagefeather service.",
+        "keywords": "WordPress on Cloudflare, WooCommerce on Cloudflare Workers, WordPress in your own Cloudflare account",
+        "url": "https://pagefeather.dev/",
+        "downloadUrl": "https://github.com/skyphusion-labs/pagefeather/releases/latest",
+        "codeRepository": "https://github.com/skyphusion-labs/pagefeather",
+        "softwareVersion": "0.5.0",
+        "releaseNotes": "https://github.com/skyphusion-labs/pagefeather/releases/tag/v0.5.0",
+        "softwareHelp": "https://github.com/skyphusion-labs/pagefeather/blob/main/docs/guide/limits.md",
+        "sameAs": [
+          "https://pagefeather.dev",
+          "https://github.com/skyphusion-labs/pagefeather"
+        ],
+        "author": { "@id": "https://skyphusion.org/#founder" },
+        "publisher": { "@id": "https://skyphusion.org/#organization" },
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "license": "https://spdx.org/licenses/GPL-2.0-or-later.html"
       },
       {
         "@type": "SoftwareApplication",
@@ -156,8 +185,8 @@
         "@type": "WebPage",
         "@id": "https://skyphusion.org/#webpage",
         "url": "https://skyphusion.org/",
-        "name": "Skyphusion Labs: free AGPL open source by Conrad Rockenhaus",
-        "description": "Skyphusion Labs builds free, open source software that is not for sale: Vivijure, Postern, Prism, The Hollow Grid, and more.",
+        "name": "Pagefeather: WordPress and WooCommerce on Cloudflare Workers | Skyphusion Labs",
+        "description": "Pagefeather runs WordPress and WooCommerce on Cloudflare Workers, in your own Cloudflare account. Pre-alpha, GPL-2.0-or-later, no hosted service. Made by Skyphusion Labs.",
         "isPartOf": { "@id": "https://skyphusion.org/#website" },
         "about": { "@id": "https://skyphusion.org/#organization" },
         "inLanguage": "en-US"
@@ -181,7 +210,8 @@
 
   <header class="hero">
     <nav class="nav" aria-label="Primary">
-      <a href="#flagship" class="nav-link">Vivijure</a>
+      <a href="#pagefeather" class="nav-link">Pagefeather</a>
+      <a href="#vivijure" class="nav-link">Vivijure</a>
       <a href="#postern" class="nav-link">Postern</a>
       <a href="#prism" class="nav-link">Prism</a>
       <a href="#projects" class="nav-link">Worlds</a>
@@ -195,16 +225,24 @@
       <p class="hero-eyebrow">skyphusion-labs / open source</p>
       <h1>We build things<br /><em>you can keep.</em></h1>
       <p class="hero-lede">
-        Not for sale. Free use forever, developed entirely in the open. Product focus is
-        <strong>Vivijure</strong> (self-hosted AI film studio: Cloudflare or your machine, dual-panel
-        parity) and <strong>Postern</strong> (mailbox for humans and agents, identity-bound). Also
-        Prism (public BYOK playground), The Hollow Grid, and AGPL tooling. Punk DIY bar with an
-        aviation-grade finish. No account walls. Your GPU, your keys, your data.
+        Not for sale. Open source under each project licence, developed entirely in the open. Our flagship is
+        <strong>Pagefeather</strong>: WordPress and WooCommerce on Cloudflare Workers, in your own
+        Cloudflare account. It is pre-alpha, and there is no hosted service. Also
+        <strong>Vivijure</strong> (self-hosted AI film studio), <strong>Postern</strong> (mailbox
+        for humans and agents), Prism (public BYOK playground), The Hollow Grid, and open source
+        tooling. Punk DIY bar with an aviation-grade finish. No account walls. Your keys, your
+        data.
       </p>
       <div class="hero-actions">
-        <a href="https://vivijure.dev" class="btn btn--primary" target="_blank" rel="noopener noreferrer">
-          <span class="btn-label">Meet Vivijure</span>
+        <a href="https://pagefeather.dev" class="btn btn--primary" data-cta="pagefeather" target="_blank" rel="noopener noreferrer">
+          <span class="btn-label">Meet Pagefeather</span>
           <span class="btn-arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="https://github.com/skyphusion-labs/pagefeather" class="btn btn--ghost" target="_blank" rel="noopener noreferrer">
+          Pagefeather on GitHub
+        </a>
+        <a href="https://vivijure.dev" class="btn btn--ghost" target="_blank" rel="noopener noreferrer">
+          Meet Vivijure
         </a>
         <a href="https://demo.posternonline.com" class="btn btn--ghost" target="_blank" rel="noopener noreferrer">
           Postern demo
@@ -225,7 +263,7 @@
       </div>
       <div class="stat">
         <dt>License</dt>
-        <dd>AGPL</dd>
+        <dd>Open source</dd>
       </div>
       <div class="stat">
         <dt>Price</dt>
@@ -239,9 +277,82 @@
   </header>
 
   <main id="main">
-    <section id="flagship" class="flagship" aria-labelledby="flagship-title">
+    <section id="pagefeather" class="flagship" data-flagship="pagefeather" aria-labelledby="pagefeather-title">
       <div class="section-head">
         <p class="section-eyebrow">Flagship</p>
+        <h2 id="pagefeather-title">Pagefeather</h2>
+        <p class="section-intro">
+          WordPress and WooCommerce on Cloudflare Workers, in your own Cloudflare account. You build
+          WordPress sites and you are tired of looking after a server. Pagefeather builds PHP as
+          WebAssembly and gives each edge platform a thin host layer: the request path, the
+          database, media, cache, cron and mail. Your wp-admin, plugins and themes work the way you
+          expect. You keep your own accounts, data and bills. Latest release:
+          <a href="https://github.com/skyphusion-labs/pagefeather/releases/latest" target="_blank" rel="noopener noreferrer">v0.5.0</a>
+          (pre-alpha). There is no hosted Pagefeather service, and nothing here sells you one.
+          Read the
+          <a href="https://github.com/skyphusion-labs/pagefeather/blob/main/docs/guide/limits.md" target="_blank" rel="noopener noreferrer">known limitations</a>
+          before you build.
+        </p>
+      </div>
+
+      <div class="flagship-grid">
+        <article class="flagship-card flagship-card--lead" data-flagship-card="pagefeather">
+          <div class="card-meta">
+            <span class="pill pill--cyan">Flagship</span>
+            <span class="pill pill--muted">Pre-alpha</span>
+            <span class="pill pill--muted">GPL-2.0-or-later</span>
+          </div>
+          <h3><a href="https://pagefeather.dev" target="_blank" rel="noopener noreferrer">Pagefeather</a></h3>
+          <p>
+            A multi-edge framework for WordPress and WooCommerce. Run WordPress on Cloudflare
+            Workers with the built-in database (Durable Object SQLite) or with your own MySQL
+            server through Hyperdrive. We run the official WordPress and WooCommerce test suites
+            against stock WordPress, and we publish the measured results, including the failures.
+          </p>
+          <a href="https://pagefeather.dev" class="card-link" data-cta="pagefeather-card" target="_blank" rel="noopener noreferrer">
+            pagefeather.dev
+          </a>
+          <a href="https://github.com/skyphusion-labs/pagefeather" class="card-link" target="_blank" rel="noopener noreferrer" style="display:block;margin-top:0.35rem">
+            github.com/skyphusion-labs/pagefeather
+          </a>
+        </article>
+
+        <article class="flagship-card">
+          <div class="card-meta">
+            <span class="pill pill--violet">Where it runs</span>
+            <span class="pill pill--muted">Cloudflare first</span>
+          </div>
+          <h3>Your account, your bill</h3>
+          <p>
+            Cloudflare Workers is the supported platform. Bunny.net and Azion are previews. Wasmer
+            Edge, Gcore FastEdge and local Deno are research. WordPress runs on Workers Free;
+            WooCommerce needs Workers Paid. For a real store, use MySQL, not the built-in database.
+          </p>
+          <a href="https://github.com/skyphusion-labs/pagefeather#where-it-runs" class="card-link" target="_blank" rel="noopener noreferrer">
+            Platform tiers
+          </a>
+        </article>
+
+        <article class="flagship-card">
+          <div class="card-meta">
+            <span class="pill pill--amber">Limits</span>
+            <span class="pill pill--muted">Read first</span>
+          </div>
+          <h3><a href="https://github.com/skyphusion-labs/pagefeather/blob/main/docs/guide/limits.md" target="_blank" rel="noopener noreferrer">Known limitations</a></h3>
+          <p>
+            Some parts are measured and solid. Some are still being built. The limits page lists
+            what does not work yet, with an issue for each item, so you can plan before you build.
+          </p>
+          <a href="https://github.com/skyphusion-labs/pagefeather/blob/main/docs/guide/limits.md" class="card-link" target="_blank" rel="noopener noreferrer">
+            docs/guide/limits.md
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section id="vivijure" class="flagship" aria-labelledby="flagship-title">
+      <div class="section-head">
+        <p class="section-eyebrow">Film studio</p>
         <h2 id="flagship-title">Vivijure</h2>
         <p class="section-intro">
           A self-hosted AI film studio you own:
@@ -573,7 +684,7 @@
         <h2 id="projects-title">The Hollow Grid</h2>
         <p class="section-intro">
           Federated text worlds on Cloudflare Workers and Durable Objects, plus language-port world
-          servers on the same Grid. Product focus remains Vivijure and Postern; the Grid stays a live
+          servers on the same Grid. Pagefeather is the flagship, then Vivijure and Postern; the Grid stays a live
           playground and proof of federation.
         </p>
       </div>
@@ -627,7 +738,7 @@
                 Sockpuppet attribution from public behavioral signals (pro se, journalists, OSINT).
                 Methodology paper (CC-BY-4.0) plus Cloudflare Workers reference implementation (AGPL).
                 The hosted service is offline, moving to a container with Hyperdrive;
-                product focus is shelved in favor of Vivijure and Postern.
+                it is shelved in favor of Pagefeather, Vivijure and Postern.
               </p>
               <a href="https://github.com/skyphusion-labs/common-thread" class="card-link" target="_blank" rel="noopener noreferrer">View repo →</a>
             </article>
@@ -638,7 +749,7 @@
           <h3 class="rail-title">Tooling</h3>
           <p class="section-intro" style="margin-bottom: 1.25rem;">
             Self-hostable tools we maintain in the open: multi-agent coordination, CI security,
-            docs search, and Discord collab. Product focus stays Vivijure and Postern; these are
+            docs search, and Discord collab. Pagefeather is the flagship, then Vivijure and Postern; these are
             still first-class AGPL (or MIT) packages others can run.
           </p>
           <ul class="project-list">
@@ -703,9 +814,9 @@
     <section id="wordpress" class="projects" aria-labelledby="wordpress-title">
       <div class="section-head">
         <p class="section-eyebrow">WordPress</p>
-        <h2 id="wordpress-title">Pagefeather</h2>
+        <h2 id="wordpress-title">WordPress on Cloudflare</h2>
         <p class="section-intro">
-          Keep the WordPress CMS, leave the LAMP box: a plugin, a framework, and a store, all on Cloudflare.
+          Keep the WordPress CMS, leave the LAMP box. Pagefeather is the flagship above; these are the plugin, the consent helper, and the store example around it.
         </p>
       </div>
 
@@ -723,7 +834,7 @@
             </li>
             <li>
               <article class="project-card">
-                <div class="card-meta"><span class="pill pill--violet">Framework</span><span class="pill pill--muted">Workers for Platforms</span></div>
+                <div class="card-meta"><span class="pill pill--cyan">Flagship</span><span class="pill pill--muted">Workers for Platforms</span></div>
                 <h4><a href="https://github.com/skyphusion-labs/pagefeather" target="_blank" rel="noopener noreferrer">Pagefeather</a></h4>
                 <p>
                   Many WordPress sites and WooCommerce stores on your own Workers for Platforms account. The default site is one Durable Object with checkout. Approach A scales out. The container store path is retired.
@@ -1106,6 +1217,9 @@
         <a href="mailto:conrad@skyphusion.org">conrad@skyphusion.org</a>
       </nav>
     </div>
+    <p class="footer-note">
+      Pagefeather is not affiliated with or endorsed by WordPress.org or the WordPress Foundation, Automattic (WooCommerce), Cloudflare, or the PHP Group. WordPress is a registered trademark of the WordPress Foundation. WooCommerce is a trademark of Automattic.
+    </p>
     <p class="footer-note">
       Built and served from a Cloudflare Worker. No framework. No build step. Just HTML, CSS, and conviction.
     </p>
