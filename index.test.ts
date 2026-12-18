@@ -111,6 +111,19 @@ describe('Pagefeather is the flagship (fl1218)', () => {
     expect(html).not.toMatch(/aggregateRating|"review"/);
   });
 
+  it('never names another product first in a "product focus" clause', () => {
+    const clauses = html.match(/product focus[^.;]*/gi) ?? [];
+    for (const c of clauses) {
+      const pf = c.indexOf('Pagefeather');
+      expect(pf, c).toBeGreaterThan(-1);
+      for (const other of ['Vivijure', 'Postern']) {
+        const i = c.indexOf(other);
+        if (i > -1) expect(pf, c).toBeLessThan(i);
+      }
+    }
+    expect(html).not.toMatch(/Product focus (is|remains|stays) Vivijure/i);
+  });
+
   it('uses no em or en dashes', () => {
     for (const text of [html, llms]) expect(text).not.toMatch(/[\u2013\u2014]/);
   });
